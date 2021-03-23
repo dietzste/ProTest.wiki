@@ -73,6 +73,7 @@ Dann weiter zum nächsten Schritt:
 <a name="Beispiel" />
 
 ## 3. Beispiel
+* **kann aus Gründen des Datenschutzes nicht gezeigt werden**
 * gezeigt wird die Einstellung des Texterkennungsfeldes, der Scale Factor Scan (`Shift`-Taste + `Test`-Button) und die Speicherung der Einstellung als Standardeinstellung (`Shift`-Taste + `Speichern`-Button)
 
 [[gifs/Texterkennung_konfigurieren.gif]]
