@@ -32,7 +32,7 @@
 <a name="Beispiel" />
 
 ## 3. Beispiel
-* **YouTube-Link:** [Link](https://youtu.be/iDnEh10Vrec)
+
 * Erklärung: Eingangsfragen für die **B161** werden übersprungen
 
 [[gifs/Eingangsfragen_B161.gif]]
