@@ -1,3 +1,5 @@
+**Aus Datenschutzgründen nicht mehr verfügbar**
+
 [Funktionen](https://github.com/dietzste/ProTest/wiki/Funktionen) > LogBuch
 
 **Überblick:**
