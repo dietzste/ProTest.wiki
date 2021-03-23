@@ -52,7 +52,7 @@
 <a name="Beispiele" />
 
 ### 3. Beispiel
-* **YouTube-Link:** [Link](https://youtu.be/bMRlxKIq-KM)
+* **Kann aus Datenschutzgründen nicht gezeigt werdeb**
 * im Beispiel wird nach einer LFD mit folgenden Kriterien gesucht: **sexPRE = 1** 
 
 [[gifs/F3_LFD-Suche_sexPRE.gif]]
