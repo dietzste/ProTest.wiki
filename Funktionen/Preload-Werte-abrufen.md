@@ -42,6 +42,6 @@
 <a name="Beispiel" />
 
 ## 3. Beispiel
-* **YouTube-Link:** [F8-Menu](https://youtu.be/EKzWTfbfjqk)
+* **Kann aus Datenschutzgründen nicht gezeigt werden**
 
 [[gifs/F8_Menu_Neu.gif]]
