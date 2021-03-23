@@ -1,0 +1,1 @@
+Stefan Dietz - dietzste@hu-berlin.de (Design inspired by [Snowplow](https://github.com/snowplow/snowplow/wiki/setting-up-snowplow))
