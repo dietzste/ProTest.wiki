@@ -40,7 +40,7 @@
 <a name="Beispiel" />
 
 ## 3. Beispiel
-* **YouTube-Link:** [Link](https://youtu.be/yj9ebLuQj5k)
+* **Kann aus Datenschutzgründen nicht gezeigt werden**
 * Erklärung: Der Ablauf wird am Beispiel der Fragenummer **58126** gezeigt, das X-Modul wird ebenfalls übersprungen
 
 [[gifs/F2_Zu_einer_Fragenummer_springen.gif]]
