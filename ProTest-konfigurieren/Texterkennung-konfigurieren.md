@@ -133,7 +133,7 @@ Wird eine bestimmte Fragenummer mit einem Buchstaben nicht richtig erkannt und s
 * **Problembeschreibung:** Direkt nach dem Start von Protest, gibt es ein Problem bei der Texterkennung bei Fragenummern mit Sonderzeichen und Buchstaben. Nach 2-3 Versuchen wird die Fragenummer jedoch von der Texterkennung korrekt identifiziert, d.h., das Problem löst sich von selbst und es muss nichts weiter getan werden. 
 * **Erklärung:** Bei der Texterkennungssoftware liegt ein Fehler vor. 
 * **Hinweis** Diese Art von Fragenummern stellen jedoch eher einen Einzelfall dar: In der "Fragenummer" kommen sowohl ein Sonderzeichen (/), ein großes I, ein weiterer Buchstabe (a) sowie Leerzeichen vor - alle jene Dinge also, mit der die Texterkennung Probleme hat.
-* **YouTube-Link:** [Link](https://youtu.be/7_b3SZPnMJA)
+
 
 [[gifs/Probleme_Texterkennung.gif]]
 
