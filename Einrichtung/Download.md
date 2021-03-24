@@ -10,7 +10,7 @@
 <a name="DownloadProTest" />
 
 ## Schritt 1: ProTest herunterladen
-* [**Download**](https://github.com/dietzste/ProTest/releases/download/v3.0.0/ProTest_v3.0.0.zip) ProTest
+* [**Download**](https://github.com/dietzste/ProTest/releases/download/v3.0.1/ProTest_v3.0.1.zip) ProTest
 * die zip-Datei (auf dem lokalen Rechner) entpacken
 * der Inhalt des entpackten Ordners sollte wie folgt aussehen:
 
